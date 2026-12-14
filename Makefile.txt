@@ -1,0 +1,8 @@
+all: README.md
+
+README.md: guessinggame.sh Makefile
+	echo "# Guessing Game" > README.md
+	echo "" >> README.md
+	echo "Project: Bash Guessing Game" >> README.md
+	echo "- Date: $$(date)" >> README.md
+	echo "- Lines in guessinggame.sh: $$(wc -l < guessinggame.sh)" >> README.md
